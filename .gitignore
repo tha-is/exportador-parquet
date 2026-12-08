@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+*.so
+*.egg-info/
+.dist/
+build/
+
+# Envs
+.venv/
+venv/
+ENV/
+env/
+
+# IDEs
+.vscode/
+.idea/
+*.iml
+
+# Outputs
+output/
+*.parquet
+
+# Secrets
+.env
+
+# Queries
+queries/processos.sql
+
+# Script Windows
+rotina_diaria.bat
+
+# Logs
+*.log
